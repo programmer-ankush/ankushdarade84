@@ -8,7 +8,7 @@
 
 - 💬 Ask me about *Web App, C++, Java, Angular, React, MySQL.
 
-- 👨‍💻 Reach out to me : *<a href="mailto:atdarade84@gmail.com" target="_blank">atdarade84@gmail.com</a>*
+- 👨‍💻 Reach out to me : *<a href="mailto:atdarade84@gmail.com" target="_blank">programmer.ankush@gmail.com</a>*
  
 - 😄 Pronouns: He/His
      
@@ -78,7 +78,7 @@
 </div>
 <br/>
 
-<h3 align="left">Project Links :</h3>
+<h3 align="left">Important Links :</h3>
 <table >
   <tr>
       <a href="https://ankush-darade.netlify.app/" target="blank"><img align="center" alt="web"  src="https://ankush-darade.netlify.app/assets/img/aiim.png" height="80" width="80" /></a>&nbsp;
@@ -91,17 +91,10 @@
    
 <br>
 
-<table>
-  <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=ankushdarade84&show_icons=true&theme=light&locale=en&rank_icon&icon_color=00FF00&title_color=FFA500" alt="ankushdarade84" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs?username=ankushdarade84&show_icons=true&theme=light&locale=en&layout=compact&langs_count=10" alt="ankushdarade84" /></td>
-  </tr>
-
-</table>
  
-<div align="center">
+<!-- <div align="center"> -->
 <!-- <p><img align="center" src="https://streak-stats.demolab.com/?user=ankushdarade84&theme=light" alt="ankushdarade84" /></p> -->
-<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=ankushdarade84" alt="GitHub Streak" /></a>
-</div>
+<!-- <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=ankushdarade84" alt="GitHub Streak" /></a> -->
+<!-- </div> -->
 
 
