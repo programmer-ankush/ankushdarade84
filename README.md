@@ -4,11 +4,19 @@
 <!-- <h3 align="center"> <img src="https://readme-typing-svg.herokuapp.com?color=0357F7&lines=Full+Stack+Java+Developer+%3A)" /> </h3> -->
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ankushdarade84&label=Profile%20views&color=brightgreen&style=flat" alt="ankushdarade84" /> </p>
 
-- 🌱 Learning Technology, Implementing Full Stack Projects 🚀
+- 🖥️ Automation Engineer, PLC Programmer, Developer, Commissioning Engineer
 
-- 💬 Ask me about *Web App, C++, Java, Angular, React, MySQL.
+- Industrial: Ladder Logic (LAD), Statement List (STL), Structured Control Language (SCL), VB Scripting / VBA.
 
-- 👨‍💻 Reach out to me : *<a href="mailto:atdarade84@gmail.com" target="_blank">programmer.ankush@gmail.com</a>*
+- General & Web: C, C++, Python, Java, JavaScript, ReactJS, Angular, HTML5, CSS3, SQL.
+
+- Lead independent project execution, site commissioning, system troubleshooting, and customer service reporting.
+Design, develop, and integrate software for PLCs, HMIs, SCADA systems, and VFD drives.
+Handle panel testing, hardware configuration, electrical drawing verification, and control documentation (FS, FAT, SAT, OQ) for pharmaceutical and manufacturing clients.
+Perform field instrument installation, maintenance, analog scaling, loop testing, and fault diagnosis to minimize site downtime.
+Engage directly with clients to manage project timelines, requirements, and deliverables.
+
+- 👨‍💻 Reach out to me : *<a href="mailto:programmer.ankush@gmail.com" target="_blank">programmer.ankush@gmail.com</a>*
  
 - 😄 Pronouns: He/His
      
