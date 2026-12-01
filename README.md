@@ -18,7 +18,7 @@ Engage directly with clients to manage project timelines, requirements, and deli
 
 - 👨‍💻 Reach out to me : *<a href="mailto:programmer.ankush@gmail.com" target="_blank">programmer.ankush@gmail.com</a>*
  
-
+ 
 <h3 align="left">Important Links :</h3>
 <table >
   <tr>
@@ -26,7 +26,7 @@ Engage directly with clients to manage project timelines, requirements, and deli
     <a href="https://todo-save.netlify.app/" target="blank"><img align="center" alt="web"  src="https://todo-save.netlify.app/img/icon.png" height="80" width="80" /></a>&nbsp;
    <a href="https://chaitali-weds-sagar.netlify.app/" target="blank"><img align="center" alt="web"  src="https://chaitali-weds-sagar.netlify.app/assets/images/sppp/C_S_Name.png" height="80" width="80" /></a>&nbsp;
         <a href="https://blind-deaf-project.netlify.app/" target="blank"><img align="center" alt="web"  src="https://blind-deaf-project.netlify.app/images/logo.png" height="80" width="80"  /></a>&nbsp;
-        <a href="https://angular-regi-page.vercel.app/" target="blank"><img align="center" alt="web"  src="https://angular-regi-page.vercel.app/assets/ankushName.jpg"height="80" width="80"  /></a>&nbsp;
+      
   </tr>
 </table>
    
